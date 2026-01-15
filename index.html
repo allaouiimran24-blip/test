@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Love Breaker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<div id="love-background"></div>
+    <div id="game-container">
+        <div id="level-transition" class="hidden">
+    <div class="fireworks-container"></div>
+    <h2 id="transition-msg">mab9a walu alwa3raa ❤️</h2>
+</div>
+        <div id="ui-layer">
+            <div>Score: <span id="score">0</span></div>
+            <div>Lives: <span id="lives">3</span></div>
+            <div>Level: <span id="level">1</span></div>
+        </div>
+
+        <div id="power-msg" class="hidden">POWER UP!</div>
+
+        <div id="playfield">
+            <div id="paddle"></div>
+            </div>
+
+        <div id="pause-menu" class="overlay hidden">
+            <h1>PAUSED</h1>
+            <button id="resume-btn">Resume</button>
+        </div>
+
+        <div id="status-menu" class="overlay hidden">
+            <div class="heart-box">
+                <div class="heart"></div>
+            </div>
+            <h1 id="status-message"></h1> <button onclick="location.reload()">Replay <3</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
